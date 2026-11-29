@@ -11,7 +11,7 @@
 # Site Basic Information
 # =============================================================================
 site:
-  title: 空桜の町 # 网站名称
+  title: 安見の町 # 网站名称
   alternate: AzumiBlog # 网站英文名称 用于页脚、Logo、@ handle 等
   subtitle: 個人デベロッパー # 网站副标题
   name: Azumi Yu # 作者名称 - 请修改为你的名字
@@ -27,10 +27,10 @@ site:
     - 博客
     - Azumi
     - Azumi Yu
-    - 空樱
-    - 空樱郁
+    - 安见
+    - 安见郁
     - AzumiBlog
-    - 空桜
+    - 安見
     - 张家赫
     - zjh
     # 请根据你的网站内容添加关键词
